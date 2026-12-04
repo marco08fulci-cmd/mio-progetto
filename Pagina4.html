@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pagina 4 - Riepilogo</title>
+</head>
+<body>
+    <h2>Riepilogo dei tuoi dati</h2>
+    <div id="risultato"></div>
+
+    <script>
+        // riprendo tutti i dati salvati nelle pagine prima
+        var nome = localStorage.getItem("nome");
+        var cognome = localStorage.getItem("cognome");
+        var eta = localStorage.getItem("eta");
+        var sesso = localStorage.getItem("sesso");
+
+        var indSped = localStorage.getItem("indirizzoSped");
+        var cittaSped = localStorage.getItem("cittaSped");
+        var nazSped = localStorage.getItem("nazioneSped");
+
+        var indFatt = localStorage.getItem("indirizzoFatt");
+        var cittaFatt = localStorage.getItem("cittaFatt");
+        var nazFatt = localStorage.getItem("nazioneFatt");
+        var cf = localStorage.getItem("cf");
+
+        // stampo tutto nella pagina
+        var div = document.getElementById("risultato");
+        div.innerHTML = 
+            "<h3>Dati Personali</h3>" +
+            "Nome: " + nome + "<br>" +
+            "Cognome: " + cognome + "<br>" +
+            "Età: " + eta + "<br>" +
+            "Sesso: " + sesso + "<br>" +
+
+            "<h3>Dati Spedizione</h3>" +
+            "Indirizzo: " + indSped + "<br>" +
+            "Città: " + cittaSped + "<br>" +
+            "Nazione: " + nazSped + "<br>" +
+
+            "<h3>Dati Fatturazione</h3>" +
+            "Indirizzo: " + indFatt + "<br>" +
+            "Città: " + cittaFatt + "<br>" +
+            "Nazione: " + nazFatt + "<br>" +
+            "Codice Fiscale: " + cf;
+    </script>
+</body>
+</html>
