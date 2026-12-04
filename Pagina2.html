@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pagina 2</title>
+</head>
+<body>
+    <h2>Dati di spedizione</h2>
+
+    Indirizzo: <input type="text" id="indirizzoSped"><br><br>
+    Città: <input type="text" id="cittaSped"><br><br>
+    Nazione: <input type="text" id="nazioneSped"><br><br>
+
+    <button onclick="salvaDati2()">Avanti</button>
+
+    <script>
+        function salvaDati2() {
+            var indirizzo = document.getElementById("indirizzoSped").value;
+            var citta = document.getElementById("cittaSped").value;
+            var nazione = document.getElementById("nazioneSped").value;
+
+            // uso nomi diversi per non sovrascrivere quelli di fatturazione
+            localStorage.setItem("indirizzoSped", indirizzo);
+            localStorage.setItem("cittaSped", citta);
+            localStorage.setItem("nazioneSped", nazione);
+
+            window.location.href = "pagina3.html";
+        }
+    </script>
+</body>
+</html>
