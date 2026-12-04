@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pagina 3</title>
+</head>
+<body>
+    <h2>Dati di fatturazione</h2>
+
+    Indirizzo: <input type="text" id="indirizzoFatt"><br><br>
+    Città: <input type="text" id="cittaFatt"><br><br>
+    Nazione: <input type="text" id="nazioneFatt"><br><br>
+    Codice Fiscale: <input type="text" id="cf"><br><br>
+
+    <button onclick="salvaDati3()">Vai al riepilogo</button>
+
+    <script>
+        function salvaDati3() {
+            var indirizzo = document.getElementById("indirizzoFatt").value;
+            var citta = document.getElementById("cittaFatt").value;
+            var nazione = document.getElementById("nazioneFatt").value;
+            var cf = document.getElementById("cf").value;
+
+            localStorage.setItem("indirizzoFatt", indirizzo);
+            localStorage.setItem("cittaFatt", citta);
+            localStorage.setItem("nazioneFatt", nazione);
+            localStorage.setItem("cf", cf);
+
+            window.location.href = "https://marco08fulci-cmd.github.io/mio-progetto/Pagina4.html";
+        }
+    </script>
+</body>
+</html>
